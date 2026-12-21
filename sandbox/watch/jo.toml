@@ -1,5 +1,5 @@
 # Requires Jo 0.14.0; Jo version constraints only accept major.minor.
-jo = "0.14"
+jo = "0.15"
 
 [module.api]
 kind = "lib"
@@ -13,7 +13,7 @@ enable-ffi = true
 src = ["../shared/Depot.jo", "Runtime.jo", "WatchImpl.jo"]
 depth = 2
 modules = ["api"]
-packages = [{ name = "harpe", version = "0.15" }]
+packages = [{ name = "harpe", version = "0.16" }]
 
 [module.guest]
 kind = "app"
